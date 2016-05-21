@@ -2,7 +2,7 @@ An example `entity` for `Role`
 ``` php
 <?php
 
-namespace Example\Model;
+namespace Example\Entity;
 
 use Newage\Annotations\Entity\Annotation;
 
