@@ -1,7 +1,7 @@
 An example `entity` for `User`
 
 ``` php
-namespace Example\Model;
+namespace Example\Entity;
 
 use Newage\Annotations\Entity\Annotation;
 
@@ -29,7 +29,7 @@ class User
 
     /**
      * @Annotation\Column({"type":"integer", "name":"role_id"})
-     * @Annotation\OneToOne({"targetEntity":"\ExampleModel\Model\Role", "columnName"="role_id", "referencedColumnName"="id"})
+     * @Annotation\OneToOne({"targetEntity":"\Example\Entity\Role", "columnName"="role_id", "referencedColumnName"="id"})
      */
     protected $role;
 
